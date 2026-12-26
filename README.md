@@ -4,7 +4,6 @@
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/Y8Y51QKI0K)
   <!-- Your website content -->
-  <script type='text/javascript' src='https://storage.ko-fi.com/cdn/widget/Widget_2.js'></script><script type='text/javascript'>kofiwidget2.init('Support me on Ko-fi', '#000103', 'Y8Y51QKI0K');kofiwidget2.draw();</script>
 <!-- Title -->
 <h3 align="center">
     <samp>
